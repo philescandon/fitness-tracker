@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Minimalist Flexed Bicep Icon - Option 2 -->
+  <!-- Teal/Cyan theme -->
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#20B2AA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#48D1CC;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Arm shape - minimalist flexed bicep -->
+  <path d="M12 48
+           Q8 40 12 32
+           Q14 28 20 26
+           Q28 24 32 20
+           Q36 16 42 16
+           Q50 16 54 22
+           Q56 26 54 32
+           Q52 38 46 40
+           Q40 42 36 44
+           Q30 46 24 48
+           Q18 50 12 48Z"
+        fill="url(#grad2)"/>
+  <!-- Bicep bulge highlight -->
+  <ellipse cx="38" cy="28" rx="8" ry="6" fill="#5FDDC5" opacity="0.6"/>
+</svg>
